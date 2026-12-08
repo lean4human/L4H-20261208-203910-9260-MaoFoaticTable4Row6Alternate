@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At N = 1 both endpoints are the sole label, all three actions fix the unique permutation, A = B = 1, and each signed difference is zero.",
+      "clause": "domain",
+      "conclusion": "The same identity is asserted for every permutation in each permitted positive size.",
+      "definitions": "Fin (n + 1) consists of the paper labels shifted down by one, with inverse shift j ↦ j + 1.",
+      "dependencies": "The target imports Mathlib. The independently compiled proof identifies the frozen Foata map with the pinned bijection and transfers MaoFoaticTableFour.table4_row7_alternate through MaoFoaticRow6Alternate.iff_row7_alternate. The compiled row_five_caption_iff_row_six_candidate uses the official frozen Target on the row 6 side. The upstream declaration is at https://github.com/the-omega-institute/trureturing/blob/0f32282effa807a75103fd2a4049cebab2bf2f71/D5/S3/Combinatorics/FundamentalBijection/MaoFoaticTableFour.lean#L275-L284.",
+      "hypotheses": "The size is positive by construction and each universally quantified object is a bijection.",
+      "nonvacuity": "At N = 3, the word 132 has A = 1 and B = 0. Each action gives 213 on this input, whose last indicator is one, so the left and right sides are both one.",
+      "quantifiers": "For every positive integer N and each permutation π of the labels 1 through N, Lean uses arbitrary n : ℕ and p : Equiv.Perm (Fin (n + 1)), with N = n + 1. The indicators and their differences are integers.",
+      "scope_and_credit": "The English and Chinese assumptions both state the domain of Mao's Table 4 permutations.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At N = 1 both endpoints are the sole label, all three actions fix the unique permutation, A = B = 1, and each signed difference is zero.",
+      "clause": "foata-and-indicators",
+      "conclusion": "The frozen Foata map agrees with Mao's bijection and its inverse is precisely the record-cut map.",
+      "definitions": "Cycle maxima are sorted increasingly and each cyclic list starts at its maximum, including the one-element word for a fixed point. The one-line map encodes permutation values in order.",
+      "dependencies": "The target imports Mathlib. The independently compiled proof identifies the frozen Foata map with the pinned bijection and transfers MaoFoaticTableFour.table4_row7_alternate through MaoFoaticRow6Alternate.iff_row7_alternate. The compiled row_five_caption_iff_row_six_candidate uses the official frozen Target on the row 6 side. The upstream declaration is at https://github.com/the-omega-institute/trureturing/blob/0f32282effa807a75103fd2a4049cebab2bf2f71/D5/S3/Combinatorics/FundamentalBijection/MaoFoaticTableFour.lean#L275-L284.",
+      "hypotheses": "The one-line encoding is injective and the canonical word of any permutation is in its image.",
+      "nonvacuity": "At N = 3, the word 132 has A = 1 and B = 0. Each action gives 213 on this input, whose last indicator is one, so the left and right sides are both one.",
+      "quantifiers": "The canonical word, Foata map and fixed-point indicators are defined on each individual permutation.",
+      "scope_and_credit": "Mao's Definitions 2.4, 2.8 and 2.9 fix the conventions. https://arxiv.org/html/2610.40882v1#S2.Thmtheorem9",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At N = 1 both endpoints are the sole label, all three actions fix the unique permutation, A = B = 1, and each signed difference is zero.",
+      "clause": "row-six-action",
+      "conclusion": "Apply F, I, F⁻¹ and D in that order, obtaining τ₆ = D ∘ F⁻¹ ∘ I ∘ F.",
+      "definitions": "In Lean, Fin.revPerm conjugation implements reversal of positions and complementation of values.",
+      "dependencies": "The target imports Mathlib. The independently compiled proof identifies the frozen Foata map with the pinned bijection and transfers MaoFoaticTableFour.table4_row7_alternate through MaoFoaticRow6Alternate.iff_row7_alternate. The compiled row_five_caption_iff_row_six_candidate uses the official frozen Target on the row 6 side. The upstream declaration is at https://github.com/the-omega-institute/trureturing/blob/0f32282effa807a75103fd2a4049cebab2bf2f71/D5/S3/Combinatorics/FundamentalBijection/MaoFoaticTableFour.lean#L275-L284.",
+      "hypotheses": "Foata and its inverse are bijections on the same permutation set, as are I and D.",
+      "nonvacuity": "At N = 3, the word 132 has A = 1 and B = 0. Each action gives 213 on this input, whose last indicator is one, so the left and right sides are both one.",
+      "quantifiers": "The action is applied to each input permutation separately at its original positive size.",
+      "scope_and_credit": "Mao's Definitions 2.10 and 2.11 fix the order I–D. https://arxiv.org/html/2610.40882v1#S7.T4.3.7",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At N = 1 both endpoints are the sole label, all three actions fix the unique permutation, A = B = 1, and each signed difference is zero.",
+      "clause": "caption-identity",
+      "conclusion": "Definition 2.11 gives τ₅ = Q² ∘ F⁻¹ ∘ I ∘ F, τ₆ = D ∘ F⁻¹ ∘ I ∘ F and τ₇ = I ∘ F⁻¹ ∘ D ∘ F. Definition 2.10 gives τ₆ = I ∘ τ₅. For each same input π, the endpoint rules give B(τ₅(π)) = B(τ₆(π)) = B(τ₇(π)) = A(π). Each caption identity is equivalent to B(τᵢ(π)) = A(π) by cancellation over ℤ.",
+      "definitions": "A and B are respectively the indicators at labels 1 and N. The two occurrences of f are both −B.",
+      "dependencies": "The target imports Mathlib. The independently compiled proof identifies the frozen Foata map with the pinned bijection and transfers MaoFoaticTableFour.table4_row7_alternate through MaoFoaticRow6Alternate.iff_row7_alternate. The compiled row_five_caption_iff_row_six_candidate uses the official frozen Target on the row 6 side. The upstream declaration is at https://github.com/the-omega-institute/trureturing/blob/0f32282effa807a75103fd2a4049cebab2bf2f71/D5/S3/Combinatorics/FundamentalBijection/MaoFoaticTableFour.lean#L275-L284.",
+      "hypotheses": "The table sets c = 0. The caption proposes the alternate function and mentions exact tests at sizes 4–7.",
+      "nonvacuity": "At N = 3, the word 132 has A = 1 and B = 0. Each action gives 213 on this input, whose last indicator is one, so the left and right sides are both one.",
+      "quantifiers": "The equation is an equality of integers for each N ≥ 1 and each π, before any orbit summation.",
+      "scope_and_credit": "The frozen Lean proposition directly states row 6 with the caption's f = −B. The shared record also covers the caption at rows 5 and 7 through the pointwise equivalences. Each main-table f = A statement uses the first output indicator and is a separate source clause. Exact source locations are https://arxiv.org/html/2610.40882v1#S7.T4.3.6, https://arxiv.org/html/2610.40882v1#S7.T4.3.7, https://arxiv.org/html/2610.40882v1#S7.T4.3.8 and https://arxiv.org/html/2610.40882v1#S7.T4.5.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "a380ca8497c72138dfba3bfd9b918ce50204bbf52ae69acd2fb9f35a27d76997",
+  "repository": "lean4human/L4H-20261208-203910-9260-MaoFoaticTable4Row6Alternate",
+  "reviewer_operation": "site-review-q_YZTawz1SAWoNFFKTVaP9iLy1RmRpYYy2zHOMkwdyE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The fixed arXiv v1 gives the ordered action and c = 0 in Table 4 and proposes the function in the caption. At either endpoint, Mao's Definition 5.9 identifies an ordinary fixed point with a split fixed point. Lemma 5.11 and Corollary 5.12 thus give preservation by F⁻¹ and F. Inversion preserves each fixed-point indicator, and reversal conjugation Q² exchanges the first and last indicators. Consequently D also exchanges them. Definition 2.11 gives τ₅ = Q² ∘ F⁻¹ ∘ I ∘ F, τ₆ = D ∘ F⁻¹ ∘ I ∘ F and τ₇ = I ∘ F⁻¹ ∘ D ∘ F. Definition 2.10 gives τ₆ = I ∘ τ₅. For each same input π, the endpoint rules give B(τ₅(π)) = B(τ₆(π)) = B(τ₇(π)) = A(π). Each caption identity is equivalent to B(τᵢ(π)) = A(π) by cancellation over ℤ. The first identity of Lemma 5.25 also gives the row 7 result since R reads the last value in the first position and inversion preserves fixed points. Mao's same-version endpoint results support written-result, and the source citation preserves the conjectural wording of the caption. The frozen Lean proposition directly states row 6 with the caption's f = −B. The shared record also covers the caption at rows 5 and 7 through the pointwise equivalences. Each main-table f = A statement uses the first output indicator and is a separate source clause. Exact source locations are https://arxiv.org/html/2610.40882v1#S7.T4.3.6, https://arxiv.org/html/2610.40882v1#S7.T4.3.7, https://arxiv.org/html/2610.40882v1#S7.T4.3.8 and https://arxiv.org/html/2610.40882v1#S7.T4.5.",
+  "source_digest": "fe3fa1171ba827997aa8f357df28a83045ec96ae654163fd775a744aa7c650dc",
+  "target_id": "proposition"
+}
