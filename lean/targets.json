@@ -9,5 +9,33 @@
   "harness_revision": "37a30f9844354f84a03ea53e59afca8da5f730cf",
   "repository": "lean4human/L4H-20261208-203910-9260-MaoFoaticTable4Row6Alternate",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Write $A(\\pi)=[\\pi(1)=1]$ and $B(\\pi)=[\\pi(N)=N]$, with integer-valued indicators. The Foata bijection $F$ starts each cycle at its maximum, orders the cycles by increasing maxima, and erases the parentheses, including those of singleton cycles. Its inverse starts a new cycle at each left-to-right maximum.\n\nLet $I$ invert a permutation, $R$ reverse positions in one-line notation, and $C$ complement values by $a\\mapsto N+1-a$. Put $Q^2=C\\circ R$ and $D=Q^2\\circ I$. The action in row 6 is $\\tau_6=D\\circ F^{-1}\\circ I\\circ F$.\n\nFor the caption's alternate function $f=-B$ with $c=0$, prove that for every such $N$ and $\\pi$,\n$$\nA(\\pi)-B(\\pi)=f(\\pi)-f(\\tau_6(\\pi))\n             =-B(\\pi)-\\bigl(-B(\\tau_6(\\pi))\\bigr).\n$$",
+          "title": "Mao's Foatic Homomesy, Table 4 caption, alternate telescoping function for inversion–rotated inverse",
+          "value": "The identity gives the exact change in the negative last fixed-point indicator under the inversion–rotated inverse action. The same change holds under the reversed ordered pair of dihedral maps in row 7."
+        },
+        "zh": {
+          "statement": "令 $A(\\pi)=[\\pi(1)=1]$、$B(\\pi)=[\\pi(N)=N]$，方括号表示整数值指示函数。Foata 双射 $F$ 从最大元开始写出每个循环，按最大元递增排列各循环，再去掉括号。单元素循环也参与这一过程。逆映射在每个从左到右的新最大值处开启一个循环。\n\n令 $I$ 取逆排列，$R$ 反转单行记号中的位置次序，$C$ 对值施行补映射 $a\\mapsto N+1-a$。令 $Q^2=C\\circ R$、$D=Q^2\\circ I$。第 6 行的作用为 $\\tau_6=D\\circ F^{-1}\\circ I\\circ F$。\n\n取图注所提的替代函数 $f=-B$ 及常数 $c=0$，证明对每个上述 $N$ 和 $\\pi$，下式逐点成立。\n$$\nA(\\pi)-B(\\pi)=f(\\pi)-f(\\tau_6(\\pi))\n             =-B(\\pi)-\\bigl(-B(\\tau_6(\\pi))\\bigr).\n$$",
+          "title": "Peter Mao《Foatic Homomesy》表 4 图注中取逆–旋转取逆作用的替代望远镜函数",
+          "value": "该恒等式给出取逆–旋转取逆作用下末位不动点指示值的负值的精确变化。第 7 行交换两个二面体映射在有序对中的位置，仍得到同一个逐点变化。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Peter Mao"
+        ],
+        "locator": "arXiv:2610.40882v1, §7, p. 36, Table 4 row 6 and caption (I–D, alternate f = −fix_N, c = 0). The same caption at row 7 (D–I) gives a pointwise equivalent identity.",
+        "path": "README.md",
+        "prior_credit": "Peter Mao proposed the alternate function in the caption. Definition 5.9, Lemma 5.11 and Corollary 5.12 show that Foata and its inverse preserve the two endpoint indicators. Inversion preserves fixed points and D interchanges the endpoints, giving B(τ₆(π)) = A(π) and the row 6 identity. The first equality of Mao's Lemma 5.25 also gives the row 7 alternate identity by reading the last position before reversal and using invariance under inversion. TrureTuring contributors formalized the full row 7 caption identity in table4_row7_alternate at 0f32282effa807a75103fd2a4049cebab2bf2f71. The accompanying Lean proof transports it to row 6 using the equality of the two actions' last fixed-point indicators at each input.",
+        "revision": "a5fa8aca4910e653ee321dd5045f8164fbc9f6f1",
+        "sha256": "fe3fa1171ba827997aa8f357df28a83045ec96ae654163fd775a744aa7c650dc"
+      },
+      "state": "preparing",
+      "target_digest": "6121291361077d4faf81b2a852e816affb87821ee17bebe2833d47be9737da6f"
+    }
+  }
 }
