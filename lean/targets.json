@@ -24,6 +24,30 @@
           "value": "该恒等式给出取逆–旋转取逆作用下末位不动点指示值的负值的精确变化。第 7 行交换两个二面体映射在有序对中的位置，仍得到同一个逐点变化。"
         }
       },
+      "review": {
+        "boundary_cases": "At N = 1 both endpoints are the sole label, all three actions fix the unique permutation, A = B = 1, and each signed difference is zero.",
+        "correspondence": {
+          "conclusion": "With f = −B and c = 0, row 6 states A(π) − B(π) = −B(π) − (−B(τ₆(π))). This is the full pointwise identity on the specified domain.",
+          "correspondence": "The canonical cycle words in Lean match Mao's convention. The one-line permutation and its inverse are recovered by injectivity and the verified Foata inverse laws. The Lean endpoint indices are 0 and Fin.last n. Definition 2.11 gives τ₅ = Q² ∘ F⁻¹ ∘ I ∘ F, τ₆ = D ∘ F⁻¹ ∘ I ∘ F and τ₇ = I ∘ F⁻¹ ∘ D ∘ F. Definition 2.10 gives τ₆ = I ∘ τ₅. For each same input π, the endpoint rules give B(τ₅(π)) = B(τ₆(π)) = B(τ₇(π)) = A(π). Each caption identity is equivalent to B(τᵢ(π)) = A(π) by cancellation over ℤ.",
+          "definitions": "Definitions 2.4 and 2.8–2.11 specify canonical cycle order, integer indicators, Foata flattening, reversal, complement, inversion, and Foatic composition order.",
+          "hypotheses": "For every positive integer N and each permutation π of the labels 1 through N, Lean uses arbitrary n : ℕ and p : Equiv.Perm (Fin (n + 1)), with N = n + 1. The indicators and their differences are integers.",
+          "reviewer": "site-review-q_YZTawz1SAWoNFFKTVaP9iLy1RmRpYYy2zHOMkwdyE",
+          "scope": "The frozen Lean proposition directly states row 6 with the caption's f = −B. The shared record also covers the caption at rows 5 and 7 through the pointwise equivalences. Each main-table f = A statement uses the first output indicator and is a separate source clause. Exact source locations are https://arxiv.org/html/2610.40882v1#S7.T4.3.6, https://arxiv.org/html/2610.40882v1#S7.T4.3.7, https://arxiv.org/html/2610.40882v1#S7.T4.3.8 and https://arxiv.org/html/2610.40882v1#S7.T4.5.",
+          "source_statement": "Peter Mao, Foatic Homomesy, arXiv:2610.40882v1 (2026), §7, printed p. 36, Table 4 rows 5–7 and the caption proposing f = −fix_N. https://arxiv.org/html/2610.40882v1#S7.T4.5"
+        },
+        "dependencies": "The target imports Mathlib. The independently compiled proof identifies the frozen Foata map with the pinned bijection and transfers MaoFoaticTableFour.table4_row7_alternate through MaoFoaticRow6Alternate.iff_row7_alternate. The compiled row_five_caption_iff_row_six_candidate uses the official frozen Target on the row 6 side. The upstream declaration is at https://github.com/the-omega-institute/trureturing/blob/0f32282effa807a75103fd2a4049cebab2bf2f71/D5/S3/Combinatorics/FundamentalBijection/MaoFoaticTableFour.lean#L275-L284.",
+        "domains": "For every positive integer N and each permutation π of the labels 1 through N, Lean uses arbitrary n : ℕ and p : Equiv.Perm (Fin (n + 1)), with N = n + 1. The indicators and their differences are integers.",
+        "evidence": {
+          "audit_sha256": "aedebc3d752f27b55079d0d23c5cdba74d62eb14ee8a3d8a90cb3a37504adb66",
+          "owner_pull_request": 1,
+          "proposal_sha256": "a380ca8497c72138dfba3bfd9b918ce50204bbf52ae69acd2fb9f35a27d76997"
+        },
+        "nonvacuity": "At N = 3, the word 132 has A = 1 and B = 0. Each action gives 213 on this input, whose last indicator is one, so the left and right sides are both one.",
+        "preparer": "site-publication-a5fa8aca4910e653ee321dd5045f8164fbc9f6f1",
+        "reviewer": "site-review-q_YZTawz1SAWoNFFKTVaP9iLy1RmRpYYy2zHOMkwdyE",
+        "source_sha256": "fe3fa1171ba827997aa8f357df28a83045ec96ae654163fd775a744aa7c650dc",
+        "target_digest": "6121291361077d4faf81b2a852e816affb87821ee17bebe2833d47be9737da6f"
+      },
       "source": {
         "authors": [
           "Peter Mao"
@@ -34,7 +58,7 @@
         "revision": "a5fa8aca4910e653ee321dd5045f8164fbc9f6f1",
         "sha256": "fe3fa1171ba827997aa8f357df28a83045ec96ae654163fd775a744aa7c650dc"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "6121291361077d4faf81b2a852e816affb87821ee17bebe2833d47be9737da6f"
     }
   }
